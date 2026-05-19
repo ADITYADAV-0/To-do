@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do App</title>
+    <meta name="description" content="A modern glass-themed to-do app with motion graphics and transparent UI.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-shape shape1"></div>
+    <div class="background-shape shape2"></div>
+    <div class="background-shape shape3"></div>
+
+    <main class="container">
+        <header class="hero">
+            <div>
+                <p class="eyebrow">Daily focus</p>
+                <h1>To - Do</h1>
+                <p class="hero-copy">Keep your day crisp and clear with a modern transparent UI, smooth motion, and intuitive task control.</p>
+            </div>
+        </header>
+
+        <section class="status-panel">
+            <div class="status-card">
+                <span class="status-label">Total</span>
+                <strong id="totalCount">0</strong>
+            </div>
+            <div class="status-card">
+                <span class="status-label">Done</span>
+                <strong id="completedCount">0</strong>
+            </div>
+            <div class="status-card accent">
+                <span class="status-label">Status</span>
+                <strong id="statusMessage">Loading...</strong>
+            </div>
+        </section>
+
+        <section class="task-input-panel">
+            <div class="form-field">
+                <label for="taskName">Task name</label>
+                <input type="text" id="taskName" placeholder="Example: Plan your launch" autocomplete="off">
+            </div>
+            <div class="form-field">
+                <label for="taskDesc">Description</label>
+                <textarea id="taskDesc" rows="3" placeholder="Add a short task summary"></textarea>
+            </div>
+            <button class="primary-btn" onclick="addTask()">Add Task</button>
+        </section>
+
+        <section class="filter-bar">
+            <button class="filter-btn active" data-filter="all" onclick="setFilter('all', this)">All</button>
+            <button class="filter-btn" data-filter="pending" onclick="setFilter('pending', this)">Pending</button>
+            <button class="filter-btn" data-filter="completed" onclick="setFilter('completed', this)">Completed</button>
+        </section>
+
+        <section id="taskList" class="task-grid"></section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
