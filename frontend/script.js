@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api/tasks";
+const API_URL = "https://to-do-lo0x.onrender.com/api/tasks";
 let tasksCache = [];
 let currentFilter = 'all';
 
